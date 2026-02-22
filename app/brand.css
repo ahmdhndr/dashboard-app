@@ -1,0 +1,8 @@
+@theme {
+  --color-system-red: oklch(0.6295 0.2558 25.99);
+  --color-primary-blue: oklch(0.2264 0.0816 257.38);
+  --color-info: oklch(0.9735 0.0168 225.19);
+  --color-hover: oklch(0.9522 0.0042 271.37);
+  --color-gradient-black: oklch(0.0996 0.0036 17.77);
+  --color-gradient-red: oklch(0.6316 0.254 28.79);
+}
